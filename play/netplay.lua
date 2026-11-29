@@ -3493,7 +3493,7 @@ function qc_rebase(d)
   for _, m in pairs(QC.spec) do if type(m) == "table" and m.at then m.at = m.at - d end end
 end
 
-function QC.mayi() return (not is_spec and local_slot >= 1 and local_slot <= 4) or (is_spec and not SCNP_SHADOW and local_slot >= 5 and local_slot <= 12) end
+function QC.mayi() return is_spec and not SCNP_SHADOW and local_slot >= 5 and local_slot <= 12 end
 for i = 1, 8 do QC.keys[i] = input:code_from_token("KEYCODE_F" .. i) end
 function QC.text(id) local t = QC.T[id]; return t and (t[cfg.lang] or t.en) or "" end
 function QC.short(id) local t = QC.S[id]; return t and (t[cfg.lang] or t.en) or "" end
