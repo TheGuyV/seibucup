@@ -116,6 +116,8 @@ button.club:focus-visible { outline: 2px solid var(--hud-yellow); outline-offset
 .season .tab:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 .season .grow { flex: 1 1 0; }
 td.clubn { white-space: normal; word-break: keep-all; }
+svg.crest { vertical-align: -5px; margin-right: 6px; }
+.motto { display: block; font-size: .78rem; opacity: .7; }
 .abbr { display: inline-block; margin-right: 6px; padding: 0 5px; background: #000; color: var(--hud-yellow); font-family: "Galmuri11", monospace; font-size: .8rem; border: 1px solid var(--panel-line); }
 .pod .clubn { font-size: .9rem; opacity: .9; margin-bottom: 6px; }
 </style>
@@ -151,6 +153,20 @@ function tab(now) {
 $("tabNow").onclick = function () { tab(true); }; $("tabPast").onclick = function () { tab(false); };
 try { if (localStorage.getItem("siteC.rankTab") === "past") tab(false); } catch (e) {}
 function form(f) { return '<span class="form">' + String(f || "").split("").slice(-5).map(function (c) { return '<i class="' + (c === "W" ? "W" : c === "L" ? "L" : "") + '"></i>'; }).join("") + "</span>"; }
+
+var CRP = { 0: "M8 6 H88 V54 C88 82 66 98 48 106 C30 98 8 82 8 54 Z", 1: "M48 6 A50 50 0 1 1 47.9 6 Z", 2: "M48 4 L90 55 L48 106 L6 55 Z", 3: "M8 8 H88 V76 L48 104 L8 76 Z" }, crN = 0;
+function crest(spec) {
+  var m = /^([0-3])\.([0-5])\.([0-9a-f]{6})\.([0-9a-f]{6})$/.exec(spec || ""); if (!m) return "";
+  var id = "rc" + (crN++), d = CRP[m[1]], c1 = "#" + m[3], c2 = "#" + m[4];
+  var pat = { "1": '<pattern id="' + id + '" width="19.2" height="10" patternUnits="userSpaceOnUse"><rect x="9.6" width="9.6" height="10" fill="' + c2 + '"/></pattern>',
+    "2": '<pattern id="' + id + '" width="96" height="112" patternUnits="userSpaceOnUse"><rect y="40" width="96" height="24" fill="' + c2 + '"/></pattern>',
+    "3": '<pattern id="' + id + '" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="11" height="22" fill="' + c2 + '"/></pattern>',
+    "4": '<pattern id="' + id + '" width="96" height="112" patternUnits="userSpaceOnUse"><rect x="48" width="48" height="112" fill="' + c2 + '"/></pattern>',
+    "5": '<pattern id="' + id + '" width="96" height="112" patternUnits="userSpaceOnUse"><path d="M48 20 l5 11 12 1 -9 8 3 12 -11 -7 -11 7 3 -12 -9 -8 12 -1z" fill="' + c2 + '"/></pattern>' }[m[2]] || "";
+  return '<svg class="crest" viewBox="0 0 96 112" width="18" height="21" aria-hidden="true"><defs>' + pat + '<clipPath id="k' + id + '"><path d="' + d + '"/></clipPath></defs><path d="' + d + '" fill="' + c1 + '"/>'
+    + (pat ? '<rect width="96" height="112" fill="url(#' + id + ')" clip-path="url(#k' + id + ')"/>' : "") + '<path d="' + d + '" fill="none" stroke="' + c2 + '" stroke-width="6"/></svg>';
+}
+function motto(m) { try { return m ? decodeURIComponent(m) : ""; } catch (e) { return ""; } }
 function club(c) { try { var f = String(c || "").split(","); return f[6] ? decodeURIComponent(f[6]) : ""; } catch (e) { return ""; } }
 function seasonName(n) { return LANG === "en" ? String(n || "").replace("11월 랭크전", "November ranked").replace("베타테스트 시즌", "Beta season").replace("알파테스트 시즌", "Alpha season").replace("시즌", "Season") : n; }
 
@@ -165,7 +181,8 @@ function drawNow() {
   $("nowEmpty").hidden = rows.length > 0; $("nowTable").hidden = rows.length === 0;
   $("nowRows").innerHTML = rows.map(function (p, i) {
     var c = club(p.c);
-    return "<tr><td class=rk>" + (i + 1) + "</td><td><b>" + esc(p.n) + "</b>" + (c ? ' <span class="sub">· ' + esc(c) + "</span>" : "") + "</td><td class=pt>" + Number(p.p) +
+    var mo = motto(p.m);
+    return "<tr><td class=rk>" + (i + 1) + "</td><td>" + crest(p.e) + "<b>" + esc(p.n) + "</b>" + (c ? ' <span class="sub">· ' + esc(c) + "</span>" : "") + (mo ? '<span class="motto">"' + esc(mo) + '"</span>' : "") + "</td><td class=pt>" + Number(p.p) +
       '</td><td class="num hide-s">' + Number(p.w) + "-" + Number(p.l) + '</td><td class="hide-s">' + form(p.f) + "</td></tr>";
   }).join("");
 }
