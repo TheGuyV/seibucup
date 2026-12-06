@@ -121,6 +121,7 @@ body.game-open { overflow: hidden; }
     <button type="button" data-k="club" aria-pressed="false"><span class="ko">클럽 매치</span><span class="en">Club match</span></button>
     <button type="button" data-k="1v1" aria-pressed="false">1:1</button>
     <button type="button" data-k="2v2" aria-pressed="false">2:2</button>
+    <button type="button" data-k="turbo" aria-pressed="false"><span class="ko">터보</span><span class="en">Turbo</span></button>
   </div>
   <p><label class="sub" for="q"><span class="ko">닉네임 찾기</span><span class="en">Find a nickname</span> </label><input id="q" type="search" style="font:inherit;padding:6px 10px;border:2px solid var(--ln);background:var(--bg);color:var(--tx)"></p>
   <div id="list"></div>
@@ -128,7 +129,7 @@ body.game-open { overflow: hidden; }
 </main>
 <script src="c.js"></script>
 <script>
-var all = null, shown = 30, filt = "all";
+var all = null, shown = 30, filt = "all", turbo = null;
 
 function rowR(r, i) {
   var h = matchRow(r);
@@ -156,10 +157,13 @@ $("list").addEventListener("click", function (e) {
 });
 function draw() {
   $("q").placeholder = L("닉네임", "nickname");
-  if (all === null) { $("list").innerHTML = '<p class="empty">' + L("불러오는 중…", "Loading…") + "</p>"; return; }
-  if (all === false) { $("list").innerHTML = '<p class="empty">' + L("경기 기록을 지금 못 읽었어요.", "Results unavailable right now.") + "</p>"; return; }
+  var src = filt === "turbo" ? turbo : all;
+  if (filt === "turbo" && turbo === null) { turbo = 0; getJSON("turbo.json").then(function (rs) { turbo = rs; draw(); }).catch(function () { turbo = false; draw(); }); }
+  if (src === null || src === 0 || src === false) $("moreBtn").hidden = true;
+  if (src === null || src === 0) { $("list").innerHTML = '<p class="empty">' + L("불러오는 중…", "Loading…") + "</p>"; return; }
+  if (src === false) { $("list").innerHTML = '<p class="empty">' + L("경기 기록을 지금 못 읽었어요.", "Results unavailable right now.") + "</p>"; return; }
   var q = $("q").value.trim().toLowerCase();
-  var rs = all.filter(function (r) { return (filt === "all" || kind(r) === filt) && (!q || (r.nicks || []).some(function (n) { return n && n.toLowerCase().indexOf(q) >= 0; })); });
+  var rs = src.filter(function (r) { return (filt === "all" || filt === "turbo" || kind(r) === filt) && (!q || (r.nicks || []).some(function (n) { return n && n.toLowerCase().indexOf(q) >= 0; })); });
   shownRows = rs.slice(0, shown);
   $("list").innerHTML = shownRows.map(rowR).join("") || '<p class="empty">' + L("맞는 경기가 없어요.", "No matching matches.") + "</p>";
   $("moreBtn").hidden = rs.length <= shown;

@@ -28,7 +28,7 @@ h2{font:700 20px "Galmuri11",monospace;margin:52px 0 12px}
 .dl{margin:0;padding:0;list-style:none}.dl li{display:flex;gap:18px;padding:12px 0;border-top:1px solid var(--ln)}
 .dl li b{width:110px;flex:none}.dl li span{color:var(--mu)}
 .mt{display:grid;grid-template-columns:1fr auto 1fr auto;gap:14px;align-items:center;padding:11px 0;border-top:1px solid var(--ln)}
-.mt .sc{font:700 18px "Galmuri11",monospace;font-variant-numeric:tabular-nums}.mt .r{text-align:right}.mt .k{color:var(--mu);font-size:13px;min-width:92px;text-align:right}
+.mt .sc{font:700 18px "Galmuri11",monospace;font-variant-numeric:tabular-nums;width:5.5em;text-align:center}.mt .r{text-align:right}.mt .k{color:var(--mu);font-size:13px;width:172px;text-align:right;white-space:nowrap}
 .mt .n{display:block;color:var(--mu);font-size:12.5px}
 .more{display:inline-block;margin-top:12px;color:var(--ac);font-weight:700;text-decoration:none}
 footer{margin:70px auto 30px;padding:24px 0;border-top:1px solid var(--ln);color:var(--mu);font-size:13px;text-align:center}
