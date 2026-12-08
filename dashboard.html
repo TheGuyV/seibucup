@@ -66,10 +66,14 @@ function dash() {
     (ME.keep ? " · " + L("자동 로그인", "staying logged in") : "") + '</span></div><button type="button" class="btn" id="logoutBtn">' + L("로그아웃", "Log out") + "</button></div>";
 
   h += '<section class="sec"><h2>' + L("리그", "League") + "<small>" + esc(s.name ? L(s.name, s.name.replace("시즌", "Season")) : "") + (s.end ? " · ~ " + esc(s.end.slice(5, 10)) : "") + "</small></h2>" +
+    (g.s2 ? '<div class="big">' + L("승점 ", "points ") + g.p + " <small>" + L("최근 " + g.s2.window + "경기", "last " + g.s2.window + " matches") + "</small></div>" +
+      '<p class="sub">' + (g.place ? L(g.place + "위 / " + g.of + "명", "#" + g.place + " of " + g.of) : L("순위표까지 " + Math.max(0, g.s2.min - g.w - g.l) + "판", Math.max(0, g.s2.min - g.w - g.l) + " matches to the table")) +
+      (g.s2.games < g.s2.unlock ? " · " + L("꾸미기가 열리기까지 " + (g.s2.unlock - g.s2.games) + "판", (g.s2.unlock - g.s2.games) + " matches until customising opens") : "") + " · " +
+      L("강한 상대를 이길수록 많이 얻고, 질 때는 적게 잃어요", "beating stronger sides gives more, losing to them costs less") + "</p>" :
     '<div class="big">' + L(g.div + "부", g.div === 1 ? "1st div." : "2nd div.") + " <small>" + (g.div === 2 ? L("승점 ", "points ") + g.p + " / " + g.target : L("승점 ", "points ") + g.p) + "</small></div>" +
     (g.div === 2 ? '<div class="bar" role="progressbar" aria-valuenow="' + g.p + '" aria-valuemax="' + g.target + '"><i style="width:' + pct + '%"></i></div><p class="sub">' +
       L("승격까지 승점 " + Math.max(0, g.target - g.p) + " · 강한 상대를 이길수록 승점이 많아요", Math.max(0, g.target - g.p) + " points to promotion · beating a stronger side gives more") + "</p>"
-      : '<p class="sub">' + (g.place ? L("1부 리그 " + g.place + "위 / " + g.of + "명", "1st division, #" + g.place + " of " + g.of) : "") + "</p>") +
+      : '<p class="sub">' + (g.place ? L("1부 리그 " + g.place + "위 / " + g.of + "명", "1st division, #" + g.place + " of " + g.of) : "") + "</p>")) +
     '<div class="kv"><div><b>' + g.w + "</b><span>" + L("승", "wins") + "</span></div><div><b>" + g.l + "</b><span>" + L("패", "losses") + "</span></div>" +
     "<div><b>" + (g.w + g.l ? Math.round(g.w * 100 / (g.w + g.l)) : 0) + "%</b><span>" + L("승률", "win rate") + "</span></div><div><b>" + (g.w + g.l) + "</b><span>" + L("클럽 매치", "club matches") + "</span></div></div></section>";
 
