@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-13 13:52","room":7,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[7,10],"ft":2,"series":"7-261213135212-6","ranked":1,"tnames":{"인형의기사":["인형의기사 FC","KOD"],"미네로":["미네로 FC","AMD"]},"nicks":["인형의기사","미네로","",""],"replay":"replays/20261213_135212_인형의기사_vs_미네로_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-13 13:49","room":6,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[3,5],"ft":2,"series":"6-261213134902-5","nicks":["rhythm","소새울","",""],"replay":"replays/20261213_134902_rhythm_vs_소새울_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-13 13:44","room":5,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[9,7],"ft":2,"series":"5-261213134423-4","ranked":1,"tnames":{"hihello":["hihello","SFL"],"인형의기사":["인형의기사 FC","KOD"]},"nicks":["hihello","인형의기사","",""],"replay":"replays/20261213_134423_hihello_vs_인형의기사_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-13 13:36","room":4,"type":"1v1","time":150,"players":2,"score":[1,0],"teams":[7,3],"ft":2,"series":"3-261213133330-3","ranked":1,"tnames":{"인형의기사":["인형의기사 FC","KOD"],"rhythm":["rhythm FC","RHY"]},"nicks":["인형의기사","rhythm","",""],"replay":"replays/20261213_133637_인형의기사_vs_rhythm_1-0_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-11 10:59","room":5,"type":"1v1","time":150,"players":2,"score":[0,1],"teams":[9,7],"ft":2,"series":"5-261211105933-5","nicks":["연합함대","김정은패스","",""],"replay":"replays/20261211_105933_연합함대_vs_김정은패스_0-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-11 10:54","room":4,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[9,7],"ft":2,"series":"4-261211105458-4","nicks":["연합함대","김정은패스","",""],"replay":"replays/20261211_105458_연합함대_vs_김정은패스_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-11 10:51","room":3,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[7,9],"ft":2,"series":"3-261211105102-3","nicks":["김정은패스","연합함대","",""],"replay":"replays/20261211_105101_김정은패스_vs_연합함대_1-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-11 10:47","room":2,"type":"1v1","time":150,"players":2,"score":[2,0],"teams":[9,7],"ft":2,"series":"2-261211104731-2","nicks":["연합함대","김정은패스","",""],"replay":"replays/20261211_104730_연합함대_vs_김정은패스_2-0_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-11 10:44","room":1,"type":"1v1","time":150,"players":2,"score":[3,1],"teams":[9,7],"ft":2,"series":"1-261211104414-1","nicks":["연합함대","김정은패스","",""],"replay":"replays/20261211_104414_연합함대_vs_김정은패스_3-1_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-11 10:47","room":2,"type":"1v1","time":150,"players":2,"score":[2,0],"teams":[9,7],"ft":2,"series":"2-261211104731-2","nicks":["연합함대","김정은패스","",""],"replay":"replays/20261211_104730_연합함대_vs_김정은패스_2-0_p1.seibu","edition":"cupsocs2"}
 ]
