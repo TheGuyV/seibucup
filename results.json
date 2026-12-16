@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-17 01:02","room":424,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[5,9],"ft":2,"series":"424-261217010225-230","nicks":["테일러장군","seed","",""],"replay":"replays/20261217_010225_테일러장군_vs_seed_1-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-17 00:57","room":423,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[5,9],"ft":2,"series":"423-261217005700-229","nicks":["테일러장군","플로레알","",""],"replay":"replays/20261217_005700_테일러장군_vs_플로레알_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-17 00:53","room":422,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[5,9],"ft":2,"series":"422-261217005338-228","nicks":["테일러장군","seed","",""],"replay":"replays/20261217_005338_테일러장군_vs_seed_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-17 00:49","room":419,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[6,3],"ft":2,"series":"417-261217004116-224","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261217_004957_신발벗어_vs_덕장배_2-1_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-14 22:54","room":87,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[6,3],"ft":2,"series":"87-261214225432-43","nicks":["테일러장군","판순이","",""],"replay":"replays/20261214_225432_테일러장군_vs_판순이_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-14 22:50","room":86,"type":"1v1","time":150,"players":2,"score":[5,2],"teams":[6,7],"ft":2,"series":"86-261214225044-42","nicks":["테일러장군","슛돌이","",""],"replay":"replays/20261214_225044_테일러장군_vs_슛돌이_5-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-14 22:47","room":85,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[3,6],"ft":2,"series":"83-261214224356-40","ranked":1,"tnames":{"판순이":["FC 판순이","YSY"],"51사단":["51사단 FC","KDI"]},"nicks":["판순이","51사단","",""],"replay":"replays/20261214_224752_판순이_vs_51사단_3-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-14 22:46","room":84,"type":"1v1","time":150,"players":2,"score":[4,5],"teams":[5,6],"ft":2,"series":"84-261214224643-41","nicks":["치주물루FC","테일러장군","",""],"replay":"replays/20261214_224642_치주물루FC_vs_테일러장군_4-5_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-14 22:43","room":83,"type":"1v1","time":150,"players":2,"score":[1,0],"teams":[3,6],"ft":2,"series":"83-261214224356-40","ranked":1,"tnames":{"판순이":["FC 판순이","YSY"],"51사단":["51사단 FC","KDI"]},"nicks":["판순이","51사단","",""],"replay":"replays/20261214_224356_판순이_vs_51사단_1-0_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-14 22:46","room":84,"type":"1v1","time":150,"players":2,"score":[4,5],"teams":[5,6],"ft":2,"series":"84-261214224643-41","nicks":["치주물루FC","테일러장군","",""],"replay":"replays/20261214_224642_치주물루FC_vs_테일러장군_4-5_p1.seibu","edition":"cupsocs2"}
 ]
