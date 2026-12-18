@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-19 00:36","room":141,"type":"2v2","time":150,"players":4,"score":[2,3],"teams":[10,5],"nicks":["루다","테일러장군","플로레알","청라대장"],"replay":"replays/20261219_003653_루다_vs_플로레알_2-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 00:35","room":142,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[5,9],"ft":2,"series":"142-261219003502-74","ranked":1,"tnames":{"로또영":["로또영 FC","LDY"],"치주물루FC":["치주물루FC","GAD"]},"nicks":["로또영","치주물루FC","",""],"replay":"replays/20261219_003501_로또영_vs_치주물루FC_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 00:32","room":141,"type":"2v2","time":150,"players":4,"score":[1,0],"teams":[5,10],"nicks":["루다","테일러장군","플로레알","청라대장"],"replay":"replays/20261219_003212_루다_vs_플로레알_1-0_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 00:28","room":141,"type":"2v2","time":150,"players":4,"score":[1,2],"teams":[3,5],"nicks":["루다","테일러장군","플로레알","청라대장"],"replay":"replays/20261219_002829_루다_vs_플로레알_1-2_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-16 22:57","room":381,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[5,5],"ft":2,"series":"381-261216225736-199","ranked":1,"tnames":{"로또영":["로또영 FC","LDY"],"sonkei":["sonkei FC","SON"]},"nicks":["로또영","sonkei","",""],"replay":"replays/20261216_225736_로또영_vs_sonkei_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-16 22:56","room":380,"type":"1v1","time":150,"players":2,"score":[3,1],"teams":[9,10],"ft":2,"series":"380-261216225657-198","nicks":["연합함대","슛돌이","",""],"replay":"replays/20261216_225657_연합함대_vs_슛돌이_3-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-16 22:53","room":379,"type":"1v1","time":150,"players":2,"score":[4,3],"teams":[9,4],"ft":2,"series":"379-261216225315-197","nicks":["연합함대","슛돌이","",""],"replay":"replays/20261216_225315_연합함대_vs_슛돌이_4-3_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-16 22:51","room":378,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[5,7],"ft":2,"series":"376-261216224729-195","ranked":1,"tnames":{"로또영":["로또영 FC","LDY"],"루다":["루다","RUD"]},"nicks":["로또영","루다","",""],"replay":"replays/20261216_225118_로또영_vs_루다_2-3_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-16 22:47","room":377,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[9,7],"ft":2,"series":"377-261216224746-196","nicks":["연합함대","슛돌이","",""],"replay":"replays/20261216_224746_연합함대_vs_슛돌이_2-1_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-16 22:51","room":378,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[5,7],"ft":2,"series":"376-261216224729-195","ranked":1,"tnames":{"로또영":["로또영 FC","LDY"],"루다":["루다","RUD"]},"nicks":["로또영","루다","",""],"replay":"replays/20261216_225118_로또영_vs_루다_2-3_p1.seibu","edition":"cupsocs2"}
 ]
