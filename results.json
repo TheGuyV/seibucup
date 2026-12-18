@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-19 01:36","room":157,"type":"2v2","time":150,"players":4,"score":[2,3],"teams":[10,9],"ft":2,"series":"157-261219013056-82","nicks":["테일러장군","플로레알","루다","김정은패스"],"replay":"replays/20261219_013643_테일러장군_vs_루다_2-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 01:30","room":157,"type":"2v2","time":150,"players":4,"score":[2,0],"teams":[5,7],"ft":2,"series":"157-261219013056-82","nicks":["테일러장군","플로레알","루다","김정은패스"],"replay":"replays/20261219_013056_테일러장군_vs_루다_2-0_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 01:28","room":155,"type":"1v1","time":150,"players":2,"score":[4,3],"teams":[6,10],"ft":2,"series":"154-261219012358-81","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261219_012800_신발벗어_vs_덕장배_4-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 01:23","room":154,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[3,10],"ft":2,"series":"154-261219012358-81","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261219_012357_신발벗어_vs_덕장배_2-1_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-17 00:16","room":406,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[9,9],"ft":2,"series":"406-261217001645-215","nicks":["연합함대","테일러장군","",""],"replay":"replays/20261217_001645_연합함대_vs_테일러장군_2-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-17 00:13","room":405,"type":"1v1","time":150,"players":2,"score":[0,3],"teams":[9,1],"ft":2,"series":"405-261217001305-214","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261217_001305_신발벗어_vs_덕장배_0-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-17 00:02","room":403,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[7,3],"ft":2,"series":"400-261216235918-213","ranked":1,"tnames":{"루다":["루다","RUD"],"소소":["COW","COW"]},"nicks":["루다","소소","",""],"replay":"replays/20261217_000238_루다_vs_소소_1-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-16 23:59","room":400,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[7,3],"ft":2,"series":"400-261216235918-213","ranked":1,"tnames":{"루다":["루다","RUD"],"소소":["COW","COW"]},"nicks":["루다","소소","",""],"replay":"replays/20261216_235918_루다_vs_소소_1-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-16 23:53","room":399,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[9,9],"ft":2,"series":"399-261216235316-212","nicks":["테일러장군","연합함대","",""],"replay":"replays/20261216_235315_테일러장군_vs_연합함대_3-2_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-16 23:59","room":400,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[7,3],"ft":2,"series":"400-261216235918-213","ranked":1,"tnames":{"루다":["루다","RUD"],"소소":["COW","COW"]},"nicks":["루다","소소","",""],"replay":"replays/20261216_235918_루다_vs_소소_1-2_p1.seibu","edition":"cupsocs2"}
 ]
