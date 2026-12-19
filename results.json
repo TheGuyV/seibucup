@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-19 17:18","room":35,"type":"1v1","time":150,"players":2,"score":[1,0],"teams":[9,9],"ft":2,"series":"35-261219171812-17","nicks":["hihello","초보입니당","",""],"replay":"replays/20261219_171811_hihello_vs_초보입니당_1-0_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 17:13","room":33,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[9,3],"ft":2,"series":"33-261219171337-16","nicks":["hihello","가벼워","",""],"replay":"replays/20261219_171337_hihello_vs_가벼워_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 17:05","room":31,"type":"1v1","time":150,"players":2,"score":[3,1],"teams":[9,5],"ft":2,"series":"31-261219170549-15","nicks":["hihello","가벼워","",""],"replay":"replays/20261219_170548_hihello_vs_가벼워_3-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 16:56","room":30,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[7,9],"ft":2,"series":"30-261219165653-14","ranked":1,"tnames":{"인형의기사":["인형의기사 FC","KOD"],"치주물루FC":["치주물루FC","GAD"]},"nicks":["인형의기사","치주물루FC","",""],"replay":"replays/20261219_165652_인형의기사_vs_치주물루FC_1-2_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-17 01:19","room":429,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[5,9],"ft":2,"series":"429-261217011934-235","nicks":["테일러장군","seed","",""],"replay":"replays/20261217_011934_테일러장군_vs_seed_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-17 01:16","room":428,"type":"1v1","time":150,"players":2,"score":[3,0],"teams":[5,9],"ft":2,"series":"428-261217011613-234","nicks":["테일러장군","seed","",""],"replay":"replays/20261217_011613_테일러장군_vs_seed_3-0_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-17 01:12","room":427,"type":"1v1","time":150,"players":2,"score":[4,1],"teams":[5,9],"ft":2,"series":"427-261217011250-233","nicks":["테일러장군","seed","",""],"replay":"replays/20261217_011250_테일러장군_vs_seed_4-1_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-17 01:09","room":426,"type":"1v1","time":150,"players":2,"score":[2,0],"teams":[5,9],"ft":2,"series":"426-261217010905-232","nicks":["테일러장군","seed","",""],"replay":"replays/20261217_010904_테일러장군_vs_seed_2-0_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-17 01:05","room":425,"type":"1v1","time":150,"players":2,"score":[1,3],"teams":[9,5],"ft":2,"series":"425-261217010553-231","nicks":["seed","테일러장군","",""],"replay":"replays/20261217_010552_seed_vs_테일러장군_1-3_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-17 01:09","room":426,"type":"1v1","time":150,"players":2,"score":[2,0],"teams":[5,9],"ft":2,"series":"426-261217010905-232","nicks":["테일러장군","seed","",""],"replay":"replays/20261217_010904_테일러장군_vs_seed_2-0_p1.seibu","edition":"cupsocs2"}
 ]
