@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-19 13:08","room":3,"type":"1v1","time":150,"players":2,"score":[1,0],"teams":[5,5],"ft":2,"series":"3-261219130831-2","nicks":["vshan","티베리아","",""],"replay":"replays/20261219_130830_vshan_vs_티베리아_1-0_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 13:05","room":2,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[5,0],"ft":2,"series":"1-261219130156-1","nicks":["vshan","티베리아","",""],"replay":"replays/20261219_130521_vshan_vs_티베리아_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 13:01","room":1,"type":"1v1","time":150,"players":2,"score":[1,0],"teams":[5,5],"ft":2,"series":"1-261219130156-1","nicks":["vshan","티베리아","",""],"replay":"replays/20261219_130156_vshan_vs_티베리아_1-0_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 01:40","room":157,"type":"2v2","time":150,"players":4,"score":[3,2],"teams":[9,10],"ft":2,"series":"157-261219013056-82","nicks":["테일러장군","플로레알","루다","김정은패스"],"replay":"replays/20261219_014058_테일러장군_vs_루다_3-2_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-17 00:28","room":410,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[9,10],"ft":2,"series":"410-261217002808-219","nicks":["연합함대","테일러장군","",""],"replay":"replays/20261217_002808_연합함대_vs_테일러장군_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-17 00:24","room":409,"type":"1v1","time":150,"players":2,"score":[1,0],"teams":[6,1],"ft":2,"series":"409-261217002452-218","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261217_002452_신발벗어_vs_덕장배_1-0_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-17 00:23","room":408,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[9,9],"ft":2,"series":"408-261217002343-217","nicks":["플로레알","연합함대","",""],"replay":"replays/20261217_002343_플로레알_vs_연합함대_1-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-17 00:20","room":407,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[9,9],"ft":2,"series":"407-261217002022-216","nicks":["테일러장군","플로레알","",""],"replay":"replays/20261217_002021_테일러장군_vs_플로레알_2-3_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-17 00:16","room":406,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[9,9],"ft":2,"series":"406-261217001645-215","nicks":["연합함대","테일러장군","",""],"replay":"replays/20261217_001645_연합함대_vs_테일러장군_2-3_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-17 00:20","room":407,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[9,9],"ft":2,"series":"407-261217002022-216","nicks":["테일러장군","플로레알","",""],"replay":"replays/20261217_002021_테일러장군_vs_플로레알_2-3_p1.seibu","edition":"cupsocs2"}
 ]
