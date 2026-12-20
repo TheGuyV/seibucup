@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-20 21:56","room":108,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[9,9],"ft":2,"series":"106-261220215317-49","ranked":1,"tnames":{"51사단":["51사단 FC","KDI"],"연합함대":["연합함대 FC","UFC"]},"nicks":["51사단","연합함대","",""],"replay":"replays/20261220_215634_51사단_vs_연합함대_1-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-20 21:53","room":107,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[4,9],"ft":2,"series":"107-261220215344-50","nicks":["판순이","치주물루FC","",""],"replay":"replays/20261220_215344_판순이_vs_치주물루FC_2-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-20 21:53","room":106,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[9,9],"ft":2,"series":"106-261220215317-49","ranked":1,"tnames":{"51사단":["51사단 FC","KDI"],"연합함대":["연합함대 FC","UFC"]},"nicks":["51사단","연합함대","",""],"replay":"replays/20261220_215317_51사단_vs_연합함대_2-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-20 21:48","room":103,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[9,4],"ft":2,"series":"103-261220214847-48","nicks":["연합함대","판순이","",""],"replay":"replays/20261220_214847_연합함대_vs_판순이_2-3_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-19 01:30","room":157,"type":"2v2","time":150,"players":4,"score":[2,0],"teams":[5,7],"ft":2,"series":"157-261219013056-82","nicks":["테일러장군","플로레알","루다","김정은패스"],"replay":"replays/20261219_013056_테일러장군_vs_루다_2-0_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 01:28","room":155,"type":"1v1","time":150,"players":2,"score":[4,3],"teams":[6,10],"ft":2,"series":"154-261219012358-81","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261219_012800_신발벗어_vs_덕장배_4-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 01:23","room":154,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[3,10],"ft":2,"series":"154-261219012358-81","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261219_012357_신발벗어_vs_덕장배_2-1_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-19 01:23","room":151,"type":"2v2","time":150,"players":4,"score":[1,2],"teams":[5,3],"ft":2,"series":"151-261219011403-80","nicks":["플로레알","김정은패스","루다","테일러장군"],"replay":"replays/20261219_012338_플로레알_vs_루다_1-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-19 01:20","room":153,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[6,10],"ft":2,"series":"150-261219011335-79","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261219_012023_신발벗어_vs_덕장배_1-2_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-19 01:23","room":151,"type":"2v2","time":150,"players":4,"score":[1,2],"teams":[5,3],"ft":2,"series":"151-261219011403-80","nicks":["플로레알","김정은패스","루다","테일러장군"],"replay":"replays/20261219_012338_플로레알_vs_루다_1-2_p1.seibu","edition":"cupsocs2"}
 ]
