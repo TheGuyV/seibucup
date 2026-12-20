@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-20 16:09","room":64,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[9,5],"ft":2,"series":"64-261220160919-22","ranked":1,"tnames":{"seed":["lilililili","GOL"],"rhythm":["rhythm FC","RHY"]},"nicks":["seed","rhythm","",""],"replay":"replays/20261220_160919_seed_vs_rhythm_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-20 16:02","room":63,"type":"1v1","time":150,"players":2,"score":[0,2],"teams":[9,3],"ft":2,"series":"62-261220155859-21","ranked":1,"tnames":{"seed":["lilililili","GOL"],"rhythm":["rhythm FC","RHY"]},"nicks":["seed","rhythm","",""],"replay":"replays/20261220_160217_seed_vs_rhythm_0-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-20 15:58","room":62,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[9,3],"ft":2,"series":"62-261220155859-21","ranked":1,"tnames":{"seed":["lilililili","GOL"],"rhythm":["rhythm FC","RHY"]},"nicks":["seed","rhythm","",""],"replay":"replays/20261220_155859_seed_vs_rhythm_1-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-20 15:52","room":59,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[5,9],"ft":2,"series":"58-261220154857-20","ranked":1,"tnames":{"rhythm":["rhythm FC","RHY"],"seed":["lilililili","GOL"]},"nicks":["rhythm","seed","",""],"replay":"replays/20261220_155222_rhythm_vs_seed_2-1_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-18 23:55","room":130,"type":"2v2","time":150,"players":4,"score":[1,3],"teams":[7,10],"nicks":["루다","미네로","치주물루FC","테일러장군"],"replay":"replays/20261218_235532_루다_vs_치주물루FC_1-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-18 23:51","room":130,"type":"2v2","time":150,"players":4,"score":[1,1],"teams":[5,8],"nicks":["루다","미네로","치주물루FC","테일러장군"],"replay":"replays/20261218_235121_루다_vs_치주물루FC_1-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-18 23:47","room":130,"type":"2v2","time":150,"players":4,"score":[1,2],"teams":[9,3],"nicks":["루다","미네로","치주물루FC","테일러장군"],"replay":"replays/20261218_234743_루다_vs_치주물루FC_1-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-18 23:43","room":130,"type":"2v2","time":150,"players":4,"score":[1,2],"teams":[5,4],"nicks":["루다","미네로","치주물루FC","테일러장군"],"replay":"replays/20261218_234341_루다_vs_치주물루FC_1-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-18 23:39","room":130,"type":"2v2","time":150,"players":4,"score":[1,2],"teams":[7,3],"nicks":["루다","미네로","치주물루FC","테일러장군"],"replay":"replays/20261218_233944_루다_vs_치주물루FC_1-2_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-18 23:43","room":130,"type":"2v2","time":150,"players":4,"score":[1,2],"teams":[5,4],"nicks":["루다","미네로","치주물루FC","테일러장군"],"replay":"replays/20261218_234341_루다_vs_치주물루FC_1-2_p1.seibu","edition":"cupsocs2"}
 ]
