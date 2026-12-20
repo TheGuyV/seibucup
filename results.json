@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-20 20:28","room":85,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[9,9],"ft":2,"series":"85-261220202816-34","nicks":["치주물루FC","연합함대","",""],"replay":"replays/20261220_202816_치주물루FC_vs_연합함대_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-20 20:24","room":84,"type":"1v1","time":150,"players":2,"score":[3,4],"teams":[9,9],"ft":2,"series":"84-261220202458-33","nicks":["연합함대","치주물루FC","",""],"replay":"replays/20261220_202458_연합함대_vs_치주물루FC_3-4_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-20 20:16","room":83,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[9,9],"ft":2,"series":"82-261220201118-32","ranked":1,"tnames":{"상봉거지오락실":["ㅠㅠ","TTT"],"치주물루FC":["치주물루FC","GAD"]},"nicks":["상봉거지오락실","치주물루FC","",""],"replay":"replays/20261220_201640_상봉거지오락실_vs_치주물루FC_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-20 20:11","room":82,"type":"1v1","time":150,"players":2,"score":[4,3],"teams":[9,9],"ft":2,"series":"82-261220201118-32","ranked":1,"tnames":{"상봉거지오락실":["ㅠㅠ","TTT"],"치주물루FC":["치주물루FC","GAD"]},"nicks":["상봉거지오락실","치주물루FC","",""],"replay":"replays/20261220_201118_상봉거지오락실_vs_치주물루FC_4-3_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-19 00:36","room":141,"type":"2v2","time":150,"players":4,"score":[2,3],"teams":[10,5],"nicks":["루다","테일러장군","플로레알","청라대장"],"replay":"replays/20261219_003653_루다_vs_플로레알_2-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 00:35","room":142,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[5,9],"ft":2,"series":"142-261219003502-74","ranked":1,"tnames":{"로또영":["로또영 FC","LDY"],"치주물루FC":["치주물루FC","GAD"]},"nicks":["로또영","치주물루FC","",""],"replay":"replays/20261219_003501_로또영_vs_치주물루FC_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-19 00:32","room":141,"type":"2v2","time":150,"players":4,"score":[1,0],"teams":[5,10],"nicks":["루다","테일러장군","플로레알","청라대장"],"replay":"replays/20261219_003212_루다_vs_플로레알_1-0_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-19 00:28","room":141,"type":"2v2","time":150,"players":4,"score":[1,2],"teams":[3,5],"nicks":["루다","테일러장군","플로레알","청라대장"],"replay":"replays/20261219_002829_루다_vs_플로레알_1-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-19 00:24","room":141,"type":"2v2","time":150,"players":4,"score":[2,1],"teams":[7,9],"nicks":["루다","테일러장군","플로레알","청라대장"],"replay":"replays/20261219_002432_루다_vs_플로레알_2-1_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-19 00:28","room":141,"type":"2v2","time":150,"players":4,"score":[1,2],"teams":[3,5],"nicks":["루다","테일러장군","플로레알","청라대장"],"replay":"replays/20261219_002829_루다_vs_플로레알_1-2_p1.seibu","edition":"cupsocs2"}
 ]
