@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-23 12:11","room":455,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[9,7],"ft":2,"series":"455-261223121141-219","ranked":1,"tnames":{"기러기":["기러기 FC","AMR"],"김정은패스":["CPU","CPU"]},"nicks":["기러기","김정은패스","",""],"replay":"replays/20261223_121141_기러기_vs_김정은패스_2-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-23 01:42","room":450,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[6,10],"ft":2,"series":"450-261223014202-217","nicks":["51사단","rhythm","",""],"replay":"replays/20261223_014201_51사단_vs_rhythm_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-23 01:38","room":449,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[4,6],"ft":2,"series":"449-261223013816-216","nicks":["rhythm","51사단","",""],"replay":"replays/20261223_013816_rhythm_vs_51사단_2-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-23 01:32","room":448,"type":"1v1","time":150,"players":2,"score":[1,0],"teams":[9,2],"ft":2,"series":"448-261223013242-215","nicks":["51사단","rhythm","",""],"replay":"replays/20261223_013242_51사단_vs_rhythm_1-0_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-20 20:37","room":89,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[9,9],"ft":2,"series":"89-261220203734-38","nicks":["치주물루FC","연합함대","",""],"replay":"replays/20261220_203734_치주물루FC_vs_연합함대_1-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-20 20:34","room":88,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[9,3],"ft":2,"series":"88-261220203442-37","nicks":["초보입니당","사이다한컵","",""],"replay":"replays/20261220_203441_초보입니당_vs_사이다한컵_2-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-20 20:33","room":87,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[9,9],"ft":2,"series":"87-261220203325-36","nicks":["치주물루FC","연합함대","",""],"replay":"replays/20261220_203324_치주물루FC_vs_연합함대_2-1_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-20 20:30","room":86,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[7,5],"ft":2,"series":"86-261220203050-35","nicks":["인형의기사","사이다한컵","",""],"replay":"replays/20261220_203050_인형의기사_vs_사이다한컵_3-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-20 20:28","room":85,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[9,9],"ft":2,"series":"85-261220202816-34","nicks":["치주물루FC","연합함대","",""],"replay":"replays/20261220_202816_치주물루FC_vs_연합함대_2-1_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-20 20:30","room":86,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[7,5],"ft":2,"series":"86-261220203050-35","nicks":["인형의기사","사이다한컵","",""],"replay":"replays/20261220_203050_인형의기사_vs_사이다한컵_3-2_p1.seibu","edition":"cupsocs2"}
 ]
