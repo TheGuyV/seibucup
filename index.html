@@ -50,7 +50,7 @@
   </section>
   <h2>3.0</h2>
   <ul class="dl">
-    <li><b><span class="ko">리그제</span><span class="en">League</span></b><span><span class="ko">승 +3 · 패 −1 · 승점 30이면 1부 리그</span><span class="en">Win +3 · loss −1 · 30 points takes you up to the first division</span></span></li>
+    <li><b><span class="ko">리그제</span><span class="en">League</span></b><span><span class="ko">최근 40경기 성적이 승점 · 강한 상대를 이길수록 많이</span><span class="en">Points = your last 40 matches · more for beating stronger sides</span></span></li>
     <li><b><span class="ko">오락실</span><span class="en">Arcade</span></b><span><span class="ko">연승 · 4인 토너먼트 · 터보 · 2:2, 줄만 서면 돼요</span><span class="en">Winner stays · 4-player cup · Turbo · 2 vs 2 - just join the line</span></span></li>
     <li><b><span class="ko">내 클럽</span><span class="en">Your club</span></b><span><span class="ko">유니폼 · 선수 이름 · 홈 구장</span><span class="en">Kits · player names · home ground</span></span></li>
     <li><b><span class="ko">정모</span><span class="en">Meetup</span></b><span><span class="ko">매일 밤 10~11시에 10분 접속하면 +50P</span><span class="en">Online for 10 minutes between 22:00 and 23:00 (Korea) - +50 club points</span></span></li>
@@ -77,8 +77,8 @@ function drawRecent() {
 }
 function drawSeason() {
   var s = lg && lg.season, end = s && s.end ? s.end.slice(5, 10) : "12-27", name = s && s.name ? s.name : "시즌 1";
-  $("season").textContent = L("2부 리그에서 시작해 1부로. " + name + ", " + end.replace("-", "월 ") + "일까지.",
-    "Start in the second division, rise to the first. " + name.replace("시즌", "Season") + " runs to " + end.replace("-", "/") + ".");
+  $("season").textContent = L("하나의 리그, 최근 40경기 성적으로 겨뤄요. " + name + ", " + end.replace("-", "월 ") + "일까지.",
+    "One league, scored on your last 40 matches. " + name.replace("시즌", "Season") + " runs to " + end.replace("-", "/") + ".");
 }
 function drawAll() { drawStatus(); drawRecent(); drawSeason(); }
 langHooks.push(drawAll); drawAll();
