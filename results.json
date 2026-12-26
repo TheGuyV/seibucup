@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-26 22:13","room":1044,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[9,9],"ft":2,"series":"1044-261226221324-507","nicks":["기러기","꼴까닷","",""],"replay":"replays/20261226_221323_기러기_vs_꼴까닷_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-26 22:08","room":1043,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[9,9],"ft":2,"series":"1043-261226220834-506","nicks":["기러기","꼴까닷","",""],"replay":"replays/20261226_220834_기러기_vs_꼴까닷_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-26 22:03","room":1042,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[9,9],"ft":2,"series":"1042-261226220342-505","nicks":["기러기","꼴까닷","",""],"replay":"replays/20261226_220341_기러기_vs_꼴까닷_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-26 21:58","room":1041,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[3,9],"ft":2,"series":"1041-261226215852-504","ranked":1,"tnames":{"해운대개나리":["개날 FC","LSJ"],"기러기":["기러기 FC","USA"]},"nicks":["해운대개나리","기러기","",""],"replay":"replays/20261226_215852_해운대개나리_vs_기러기_1-2_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-24 19:40","room":690,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[7,10],"ft":2,"series":"690-261224194019-313","ranked":1,"tnames":{"인형의기사":["인형의기사 FC","KOD"],"연합함대":["연합함대 FC","UFC"]},"nicks":["인형의기사","연합함대","",""],"replay":"replays/20261224_194019_인형의기사_vs_연합함대_1-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-24 18:06","room":686,"type":"1v1","time":150,"players":2,"score":[5,1],"teams":[9,9],"ft":2,"series":"686-261224180600-311","nicks":["테일러장군","치주물루FC","",""],"replay":"replays/20261224_180559_테일러장군_vs_치주물루FC_5-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-24 18:01","room":685,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[9,5],"ft":2,"series":"685-261224180119-310","nicks":["테일러장군","치주물루FC","",""],"replay":"replays/20261224_180119_테일러장군_vs_치주물루FC_3-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-24 17:57","room":684,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[9,5],"ft":2,"series":"684-261224175734-309","nicks":["테일러장군","치주물루FC","",""],"replay":"replays/20261224_175733_테일러장군_vs_치주물루FC_2-1_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-24 17:53","room":683,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[9,7],"ft":2,"series":"683-261224175358-308","nicks":["테일러장군","김정은패스","",""],"replay":"replays/20261224_175358_테일러장군_vs_김정은패스_2-1_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-24 17:57","room":684,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[9,5],"ft":2,"series":"684-261224175734-309","nicks":["테일러장군","치주물루FC","",""],"replay":"replays/20261224_175733_테일러장군_vs_치주물루FC_2-1_p1.seibu","edition":"cupsocs2"}
 ]
