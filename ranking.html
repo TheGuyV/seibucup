@@ -115,6 +115,8 @@ button.club:focus-visible { outline: 2px solid var(--hud-yellow); outline-offset
 .season .tab.past[aria-pressed="true"] { background: #fff; color: #000; border-color: #fff; }
 .season .tab:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 .season .grow { flex: 1 1 0; }
+.btn-past { padding: 8px 14px; border: 2px solid currentColor; color: inherit; background: transparent; font: inherit; font-weight: 700; cursor: pointer; }
+.btn-past:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 td.clubn { white-space: normal; word-break: keep-all; }
 svg.crest { vertical-align: -5px; margin-right: 6px; }
 .motto { display: block; font-size: .78rem; opacity: .7; }
@@ -133,6 +135,7 @@ svg.crest { vertical-align: -5px; margin-right: 6px; }
   </div>
   <section id="now">
     <p class="sub" id="nowInfo"></p>
+    <p id="nowPast" hidden><button type="button" class="btn-past" id="nowPastBtn"></button></p>
     <table class="tb" id="nowTable" hidden><thead><tr><th>#</th><th><span class="ko">닉네임 · 클럽</span><span class="en">Nickname · club</span></th><th class="num"><span class="ko">승점</span><span class="en">Pts</span></th><th class="num hide-s">W-L</th><th class="hide-s"><span class="ko">최근</span><span class="en">Form</span></th></tr></thead><tbody id="nowRows"></tbody></table>
     <p class="empty" id="nowEmpty" hidden><span class="ko">아직 1부 리그에 오른 클럽이 없어요. 2부 리그에서 승점 30을 모으면 이 표에 올라와요.</span><span class="en">Nobody has reached the first division yet. 30 points in the second division put you on this table.</span></p>
     <p class="sub" id="nowNote" style="margin-top:14px"><span class="ko">2부 리그 순위는 PC 런처의 리그 카드에서 볼 수 있어요. 클럽 매치가 끝날 때마다 몇 분 안에 바뀌어요.</span><span class="en">The second division's table is on the league card in the PC launcher. It changes within minutes of every club match.</span></p>
@@ -192,30 +195,39 @@ function drawNow() {
       '</td><td class="num hide-s">' + Number(p.w) + "-" + Number(p.l) + '</td><td class="hide-s">' + form(p.f) + "</td></tr>";
   }).join("");
 }
-getJSON("league.json").then(function (l) { league = l; drawNow(); }).catch(function () { leagueFailed = true; drawNow(); });
 
-var pastList = [], pastCache = {}, pastId = null;
+var pastList = [], pastCache = {}, pastId = null, pastLg = [], pastRk = [];
 function drawPast() {
+  $("nowPast").hidden = !pastLg.length;
+  if (pastLg.length) $("nowPastBtn").textContent = L(pastLg[0].name + " 최종 순위 보기", "Final table of " + seasonName(pastLg[0].name));
   $("pastSel").innerHTML = pastList.map(function (p) { return '<option value="' + esc(p.id) + '"' + (p.id === pastId ? " selected" : "") + ">" + esc(seasonName(p.name)) + "</option>"; }).join("");
   var d = pastCache[pastId];
   if (!pastId) { $("pastInfo").textContent = L("지난 시즌 목록을 지금 못 읽었어요.", "The past seasons are unavailable right now."); return; }
   if (!d) { $("pastRows").innerHTML = '<tr><td colspan="4" class="sub">' + L("불러오는 중…", "Loading…") + "</td></tr>"; return; }
   var s = d.season || {};
-  $("pastInfo").textContent = (s.start || "").slice(0, 10) + " ~ " + (s.end || "").slice(0, 10) + " · " + L("랭크전 ", "ranked ") + Number(d.games || 0) + L("경기", " matches");
-  $("pastRows").innerHTML = (d.players || []).map(function (p, i) {
-    return "<tr><td class=rk>" + (i + 1) + "</td><td>" + esc(p.n) + "</td><td class=pt>" + Number(p.p) + '</td><td class="num hide-s">' + Number(p.w) + "-" + Number(p.l) + "</td></tr>";
+  $("pastInfo").textContent = (s.start || "").slice(0, 10) + " ~ " + (s.end || "").slice(0, 10) + " · " + (d.d1 ? L("1부 리그 최종 순위 · 클럽 매치 ", "first division, final table · club matches ") + Number(d.games || 0).toLocaleString() + L("경기", "") : L("랭크전 ", "ranked ") + Number(d.games || 0) + L("경기", " matches"));
+  $("pastRows").innerHTML = (d.d1 || d.players || []).map(function (p, i) {
+    var c = d.d1 ? club(p.c) : "";
+    return "<tr><td class=rk>" + (i + 1) + "</td><td>" + (d.d1 ? crest(p.e) + "<b>" + esc(p.n) + "</b>" : esc(p.n)) + (c ? ' <span class="sub">· ' + esc(c) + "</span>" : "") + "</td><td class=pt>" + Number(p.p) + '</td><td class="num hide-s">' + Number(p.w) + "-" + Number(p.l) + "</td></tr>";
   }).join("") || '<tr><td colspan="4" class="sub">' + L("기록이 없어요.", "No records.") + "</td></tr>";
 }
 function showPast(id) {
   pastId = id; drawPast();
   if (pastCache[id]) return;
   var isLocal = LOCAL_PAST.some(function (p) { return p.id === id; });
-  (isLocal ? fetch("ranking_" + id + ".json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }) : getJSON("ranking_" + encodeURIComponent(id) + ".json")).then(function (d) { pastCache[id] = d; if (pastId === id) drawPast(); })
+  (isLocal ? fetch("ranking_" + id + ".json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }) : getJSON(id.indexOf("lg:") === 0 ? "league_" + encodeURIComponent(id.slice(3)) + ".json" : "ranking_" + encodeURIComponent(id) + ".json")).then(function (d) { pastCache[id] = d; if (pastId === id) drawPast(); })
     .catch(function () { $("pastRows").innerHTML = '<tr><td colspan="4" class="sub">' + L("이 시즌 기록을 지금 못 읽었어요.", "This season is unavailable right now.") + "</td></tr>"; });
 }
 $("pastSel").onchange = function () { showPast(this.value); };
-getJSON("ranking.json").then(function (r) { pastList = LOCAL_PAST.concat((r.past || []).slice().reverse()); if (pastList.length) showPast(pastList[0].id); else drawPast(); })
-  .catch(function () { pastList = LOCAL_PAST.slice(); if (pastList.length) showPast(pastList[0].id); else drawPast(); });
+function pastReady() {
+  pastList = pastLg.concat(LOCAL_PAST, pastRk);
+  if (pastList.length) showPast(pastList[0].id); else drawPast();
+}
+$("nowPastBtn").onclick = function () { tab(false); showPast(pastLg[0].id); };
+Promise.all([
+  getJSON("league.json").then(function (l) { league = l; pastLg = (l.past || []).slice().reverse().map(function (p) { return { id: "lg:" + p.id, name: p.name }; }); drawNow(); }).catch(function () { leagueFailed = true; drawNow(); }),
+  getJSON("ranking.json").then(function (r) { pastRk = (r.past || []).slice().reverse(); }).catch(function () {})
+]).then(pastReady);
 langHooks.push(function () { drawNow(); drawPast(); });
 </script>
 </body></html>
