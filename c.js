@@ -5,6 +5,8 @@ var COUNTRY = [["이탈리아", "Italy"], ["스페인", "Spain"], ["네덜란드
   ["프랑스", "France"], ["브라질", "Brazil"], ["아르헨티나", "Argentina"], ["독일", "Germany"], ["일본", "Japan"], ["GOD", "GOD"]];
 var PAGES = [["index", "홈", "Home"], ["download", "다운로드", "Download"], ["ranking", "순위", "Rankings"], ["results", "경기 기록", "Results"], ["guide", "안내", "Guide"], ["dashboard", "내 기록", "My page"]];
 
+var FAMILY = [["twc98", "테크모 월드컵\u00a098", "Tecmo World Cup '98"], ["rg2", "런앤건2", "Run and Gun\u00a02"], ["tekkentag", "철권 태그", "Tekken Tag"], ["sf2", "스트리트 파이터\u00a0II", "Street Fighter\u00a0II"]];
+
 function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 function $(id) { return document.getElementById(id); }
 function getJSON(name) { return fetch(DATA + name + "?" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
@@ -25,16 +27,15 @@ function setLang(l) {
   var here = (location.pathname.split("/").pop() || "index.html").replace(".html", "") || "index";
   var nav = PAGES.map(function (p) { return '<a href="' + p[0] + '.html"' + (p[0] === here ? ' aria-current="page"' : "") + ">" + B(p[1], p[2]) + "</a>"; }).join("");
   document.body.insertAdjacentHTML("afterbegin",
+    '<nav class="fam" aria-label="family sites"><div class="wrap"><b>' + B("패밀리 사이트", "Family sites") + '</b>' +
+    FAMILY.map(function (f) { return '<a href="https://' + f[0] + '.seibucup.online/"><img src="fam_' + f[0] + '.webp" width="28" height="28" alt="">' + B(f[1], f[2]) + "</a>"; }).join("") + "</div></nav>" +
     '<header><div class="wrap"><a class="logo" href="index.html">SEIBU CUP</a><nav aria-label="menu">' + nav +
     '<button type="button" class="langbtn" id="langBtn">' + B("English", "한국어") + "</button></nav></div></header>");
   document.body.insertAdjacentHTML("beforeend",
     '<footer class="wrap"><p>' + B("원작사와 관계없는 비공식 팬 프로젝트예요.", "An unofficial fan project, not related to the original publisher.") + "<br>Seibu Cup Soccer © 1992 Seibu Kaihatsu.</p><p>" +
     '<a href="donate.html">' + B("응원", "Support") + '</a><a href="license.html">' + B("라이선스", "License") + '</a><a href="privacy.html">' + B("개인정보", "Privacy") + "</a>" +
     '<a href="https://cafe.naver.com/seibucup">' + B("네이버 카페", "Naver Cafe") + "</a>" +
-    '<button type="button" class="theme" id="themeBtn"></button></p>' +
-    '<p class="fam">' + B("패밀리 사이트", "Family sites") + ': <a href="https://twc98.seibucup.online/">' + B("테크모 월드컵 98", "Tecmo World Cup \'98") + '</a>' +
-    '<a href="https://rg2.seibucup.online/">' + B("런앤건2", "Run and Gun 2") + '</a><a href="https://tekkentag.seibucup.online/">' + B("철권 태그", "Tekken Tag") + '</a>' +
-    '<a href="https://sf2.seibucup.online/">' + B("스트리트 파이터 II", "Street Fighter II") + '</a></p></footer>');
+    '<button type="button" class="theme" id="themeBtn"></button></p></footer>');
   $("langBtn").onclick = function () { setLang(LANG === "en" ? "ko" : "en"); };
   var modes = ["auto", "light", "dark"], m = "auto";
   var names = { auto: ["자동", "auto"], light: ["밝게", "light"], dark: ["어둡게", "dark"] };
