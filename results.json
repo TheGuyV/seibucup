@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-27 18:43","room":86,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[3,10],"ft":2,"series":"86-261227184350-40","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261227_184350_신발벗어_vs_덕장배_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-27 18:37","room":84,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[3,10],"ft":2,"series":"84-261227183718-39","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261227_183717_신발벗어_vs_덕장배_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-27 18:32","room":81,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[3,3],"ft":2,"series":"81-261227183204-38","nicks":["rhythm","소새울","",""],"replay":"replays/20261227_183203_rhythm_vs_소새울_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-27 18:30","room":80,"type":"1v1","time":150,"players":2,"score":[0,1],"teams":[6,10],"ft":2,"series":"78-261227182559-37","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261227_183020_신발벗어_vs_덕장배_0-1_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-25 15:18","room":829,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[5,5],"ft":2,"series":"829-261225151822-395","ranked":1,"tnames":{"로또영":["로또영 FC","LDY"],"sonkei":["sonkei FC","SON"]},"nicks":["로또영","sonkei","",""],"replay":"replays/20261225_151822_로또영_vs_sonkei_1-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-25 14:44","room":828,"type":"1v1","time":150,"players":2,"score":[3,1],"teams":[9,9],"ft":2,"series":"828-261225144413-394","nicks":["seed","초보입니당","",""],"replay":"replays/20261225_144413_seed_vs_초보입니당_3-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-25 14:25","room":827,"type":"1v1","time":150,"players":2,"score":[4,0],"teams":[9,9],"ft":2,"series":"827-261225142532-393","nicks":["seed","초보입니당","",""],"replay":"replays/20261225_142532_seed_vs_초보입니당_4-0_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-25 09:46","room":826,"type":"1v1","time":150,"players":2,"score":[0,3],"teams":[4,5],"arcade":1,"nicks":["미국","대한민국","",""],"replay":"replays/20261225_094604_arcade_0-3_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-25 09:33","room":825,"type":"1v1","time":150,"players":2,"score":[1,1],"teams":[9,4],"arcade":1,"nicks":["서독","미국","",""],"replay":"replays/20261225_093351_arcade_1-1_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-25 09:46","room":826,"type":"1v1","time":150,"players":2,"score":[0,3],"teams":[4,5],"arcade":1,"nicks":["미국","대한민국","",""],"replay":"replays/20261225_094604_arcade_0-3_p1.seibu","edition":"cupsocs2"}
 ]
