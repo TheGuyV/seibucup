@@ -1,4 +1,5 @@
 [
+{"when":"2026-12-27 18:30","room":80,"type":"1v1","time":150,"players":2,"score":[0,1],"teams":[6,10],"ft":2,"series":"78-261227182559-37","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261227_183020_신발벗어_vs_덕장배_0-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-27 18:25","room":78,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[6,10],"ft":2,"series":"78-261227182559-37","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261227_182558_신발벗어_vs_덕장배_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-27 18:25","room":77,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[3,10],"ft":2,"series":"74-261227182118-36","ranked":1,"tnames":{"rhythm":["rhythm FC","RHY"],"드래곤타이거":["드래곤타이거","CYB"]},"nicks":["rhythm","드래곤타이거","",""],"replay":"replays/20261227_182505_rhythm_vs_드래곤타이거_2-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-27 18:21","room":75,"type":"1v1","time":150,"players":2,"score":[1,0],"teams":[6,10],"ft":2,"series":"72-261227181439-35","nicks":["신발벗어","덕장배","",""],"replay":"replays/20261227_182143_신발벗어_vs_덕장배_1-0_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-25 09:46","room":826,"type":"1v1","time":150,"players":2,"score":[0,3],"teams":[4,5],"arcade":1,"nicks":["미국","대한민국","",""],"replay":"replays/20261225_094604_arcade_0-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-25 09:33","room":825,"type":"1v1","time":150,"players":2,"score":[1,1],"teams":[9,4],"arcade":1,"nicks":["서독","미국","",""],"replay":"replays/20261225_093351_arcade_1-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-25 00:53","room":824,"type":"1v1","time":150,"players":2,"score":[4,3],"teams":[10,3],"ft":2,"series":"824-261225005323-392","nicks":["미네로","청라대장","",""],"replay":"replays/20261225_005322_미네로_vs_청라대장_4-3_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-25 00:27","room":822,"type":"1v1","time":150,"players":2,"score":[4,2],"teams":[9,10],"ft":2,"series":"822-261225002758-391","nicks":["테일러장군","플로레알","",""],"replay":"replays/20261225_002758_테일러장군_vs_플로레알_4-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-25 00:23","room":821,"type":"1v1","time":150,"players":2,"score":[3,0],"teams":[9,3],"ft":2,"series":"821-261225002358-390","nicks":["테일러장군","플로레알","",""],"replay":"replays/20261225_002358_테일러장군_vs_플로레알_3-0_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-25 00:27","room":822,"type":"1v1","time":150,"players":2,"score":[4,2],"teams":[9,10],"ft":2,"series":"822-261225002758-391","nicks":["테일러장군","플로레알","",""],"replay":"replays/20261225_002758_테일러장군_vs_플로레알_4-2_p1.seibu","edition":"cupsocs2"}
 ]
