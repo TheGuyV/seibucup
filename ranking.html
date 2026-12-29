@@ -176,6 +176,15 @@ function seasonName(n) { return LANG === "en" ? String(n || "").replace("11월 �
 var LOCAL_PAST = [];
 
 var league = null, leagueFailed = false;
+
+function withHidden(d) {
+  var rows = ((d && d.d1) || []).slice();
+  ((d && d.hid) || []).slice().sort(function (a, b) { return a - b; }).forEach(function (at) { rows.splice(at - 1, 0, { hid: true }); });
+  return rows;
+}
+function hidRow(at, full) {
+  return "<tr><td class=rk>" + at + '</td><td class="sub">' + L("비공개", "Private") + '</td><td class="pt sub">-</td><td class="num hide-s sub">-</td>' + (full ? '<td class="hide-s"></td>' : "") + "</tr>";
+}
 function drawNow() {
   var s = (league && league.season) || { name: "시즌 1", start: "2026-11-27", end: "2026-12-27" };
   var prize = ((league && league.prizes) || [3000])[0];
@@ -186,9 +195,10 @@ function drawNow() {
     $("nowNote").textContent = L("승점은 최근 " + s2.window + "경기 성적의 합이에요 (이기면 +2~+5, 지면 −1~−3, 강한 상대일수록 많이 얻고 적게 잃어요). 클럽 매치가 끝날 때마다 몇 분 안에 바뀌어요. 시즌 보상은 마지막 7일에 클럽 매치를 10판 이상 한 클럽이 받고, 그 7일의 밤 순위 평균으로 정해요.",
       "Points are the sum of the last " + s2.window + " matches (a win +2 to +5, a loss −1 to −3; more for beating, less for losing to stronger sides). It changes within minutes of every club match. Season prizes go to clubs with 10+ club matches in the last 7 days, ranked by the average of those nights' places.");
   }
-  var rows = (league && league.d1) || [];
+  var rows = withHidden(league);
   $("nowEmpty").hidden = rows.length > 0; $("nowTable").hidden = rows.length === 0;
   $("nowRows").innerHTML = rows.map(function (p, i) {
+    if (p.hid) return hidRow(i + 1, true);
     var c = club(p.c);
     var mo = motto(p.m);
     return "<tr><td class=rk>" + (i + 1) + "</td><td>" + crest(p.e) + "<b>" + esc(p.n) + "</b>" + (c ? ' <span class="sub">· ' + esc(c) + "</span>" : "") + (mo ? '<span class="motto">"' + esc(mo) + '"</span>' : "") + "</td><td class=pt>" + Number(p.p) +
@@ -206,7 +216,8 @@ function drawPast() {
   if (!d) { $("pastRows").innerHTML = '<tr><td colspan="4" class="sub">' + L("불러오는 중…", "Loading…") + "</td></tr>"; return; }
   var s = d.season || {};
   $("pastInfo").textContent = (s.start || "").slice(0, 10) + " ~ " + (s.end || "").slice(0, 10) + " · " + (d.d1 ? L("1부 리그 최종 순위 · 클럽 매치 ", "first division, final table · club matches ") + Number(d.games || 0).toLocaleString() + L("경기", "") : L("랭크전 ", "ranked ") + Number(d.games || 0) + L("경기", " matches"));
-  $("pastRows").innerHTML = (d.d1 || d.players || []).map(function (p, i) {
+  $("pastRows").innerHTML = (d.d1 ? withHidden(d) : d.players || []).map(function (p, i) {
+    if (p.hid) return hidRow(i + 1, false);
     var c = d.d1 ? club(p.c) : "";
     return "<tr><td class=rk>" + (i + 1) + "</td><td>" + (d.d1 ? crest(p.e) + "<b>" + esc(p.n) + "</b>" : esc(p.n)) + (c ? ' <span class="sub">· ' + esc(c) + "</span>" : "") + "</td><td class=pt>" + Number(p.p) + '</td><td class="num hide-s">' + Number(p.w) + "-" + Number(p.l) + "</td></tr>";
   }).join("") || '<tr><td colspan="4" class="sub">' + L("기록이 없어요.", "No records.") + "</td></tr>";
