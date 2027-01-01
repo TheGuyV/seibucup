@@ -1,4 +1,5 @@
 [
+{"when":"2027-01-01 15:51","room":33,"type":"1v1","time":150,"players":2,"score":[0,1],"teams":[9,9],"ft":2,"series":"32-270101154759-19","ranked":1,"tnames":{"yeseo":["yeseo FC","YES"],"트랜스포머":["트랜스포머 FX","RBT"]},"nicks":["yeseo","트랜스포머","",""],"replay":"replays/20270101_155100_yeseo_vs_트랜스포머_0-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2027-01-01 15:47","room":32,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[9,9],"ft":2,"series":"32-270101154759-19","ranked":1,"tnames":{"yeseo":["yeseo FC","YES"],"트랜스포머":["트랜스포머 FX","RBT"]},"nicks":["yeseo","트랜스포머","",""],"replay":"replays/20270101_154759_yeseo_vs_트랜스포머_1-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2027-01-01 15:43","room":31,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[6,9],"ft":2,"series":"31-270101154338-18","ranked":1,"tnames":{"로또영":["로또영 FC","LDY"],"yeseo":["yeseo FC","YES"]},"nicks":["로또영","yeseo","",""],"replay":"replays/20270101_154337_로또영_vs_yeseo_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2027-01-01 15:39","room":30,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[10,9],"ft":2,"series":"29-270101153611-17","ranked":1,"tnames":{"레온":["레온 FC","LEO"],"yeseo":["yeseo FC","YES"]},"nicks":["레온","yeseo","",""],"replay":"replays/20270101_153939_레온_vs_yeseo_2-1_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-30 18:04","room":10,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[9,4],"nicks":["워리우겐","yeseo","",""],"replay":"replays/20261230_180435_워리우겐_vs_yeseo_1-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-30 18:00","room":10,"type":"1v1","time":150,"players":2,"score":[2,0],"teams":[9,10],"nicks":["워리우겐","yeseo","",""],"replay":"replays/20261230_180024_워리우겐_vs_yeseo_2-0_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-30 17:56","room":10,"type":"1v1","time":150,"players":2,"score":[0,0],"teams":[5,10],"nicks":["워리우겐","yeseo","",""],"replay":"replays/20261230_175635_워리우겐_vs_yeseo_0-0_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-30 17:53","room":10,"type":"1v1","time":150,"players":2,"score":[2,0],"teams":[5,0],"nicks":["워리우겐","yeseo","",""],"replay":"replays/20261230_175315_워리우겐_vs_yeseo_2-0_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-30 17:49","room":10,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[5,9],"nicks":["워리우겐","yeseo","",""],"replay":"replays/20261230_174920_워리우겐_vs_yeseo_2-3_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-30 17:53","room":10,"type":"1v1","time":150,"players":2,"score":[2,0],"teams":[5,0],"nicks":["워리우겐","yeseo","",""],"replay":"replays/20261230_175315_워리우겐_vs_yeseo_2-0_p1.seibu","edition":"cupsocs2"}
 ]
