@@ -136,14 +136,14 @@ svg.crest { vertical-align: -5px; margin-right: 6px; }
   <section id="now">
     <p class="sub" id="nowInfo"></p>
     <p id="nowPast" hidden><button type="button" class="btn-past" id="nowPastBtn"></button></p>
-    <table class="tb" id="nowTable" hidden><thead><tr><th>#</th><th><span class="ko">닉네임 · 클럽</span><span class="en">Nickname · club</span></th><th class="num"><span class="ko">승점</span><span class="en">Pts</span></th><th class="num hide-s">W-L</th><th class="hide-s"><span class="ko">최근</span><span class="en">Form</span></th></tr></thead><tbody id="nowRows"></tbody></table>
+    <table class="tb" id="nowTable" hidden><thead><tr><th>#</th><th><span class="ko">닉네임 · 클럽</span><span class="en">Nickname · club</span></th><th class="num"><span class="ko">승점</span><span class="en">Pts</span></th><th class="num hide-s">W-L</th><th class="num"><span class="ko">승률</span><span class="en">Win %</span></th><th class="hide-s"><span class="ko">최근</span><span class="en">Form</span></th></tr></thead><tbody id="nowRows"></tbody></table>
     <p class="empty" id="nowEmpty" hidden><span class="ko">아직 1부 리그에 오른 클럽이 없어요. 2부 리그에서 승점 30을 모으면 이 표에 올라와요.</span><span class="en">Nobody has reached the first division yet. 30 points in the second division put you on this table.</span></p>
     <p class="sub" id="nowNote" style="margin-top:14px"><span class="ko">2부 리그 순위는 PC 런처의 리그 카드에서 볼 수 있어요. 클럽 매치가 끝날 때마다 몇 분 안에 바뀌어요.</span><span class="en">The second division's table is on the league card in the PC launcher. It changes within minutes of every club match.</span></p>
   </section>
   <section id="past" hidden>
     <p><label for="pastSel" class="sub"><span class="ko">시즌</span><span class="en">Season</span> </label><select id="pastSel"></select></p>
     <p class="sub" id="pastInfo"></p>
-    <table class="tb"><thead><tr><th>#</th><th><span class="ko">닉네임</span><span class="en">Nickname</span></th><th class="num"><span class="ko">점수</span><span class="en">Points</span></th><th class="num hide-s">W-L</th></tr></thead><tbody id="pastRows"></tbody></table>
+    <table class="tb"><thead><tr><th>#</th><th><span class="ko">닉네임</span><span class="en">Nickname</span></th><th class="num"><span class="ko">점수</span><span class="en">Points</span></th><th class="num hide-s">W-L</th><th class="num"><span class="ko">승률</span><span class="en">Win %</span></th></tr></thead><tbody id="pastRows"></tbody></table>
   </section>
 </main>
 <script src="c.js"></script>
@@ -183,7 +183,11 @@ function withHidden(d) {
   return rows;
 }
 function hidRow(at, full) {
-  return "<tr><td class=rk>" + at + '</td><td class="sub">' + L("비공개", "Private") + '</td><td class="pt sub">-</td><td class="num hide-s sub">-</td>' + (full ? '<td class="hide-s"></td>' : "") + "</tr>";
+  return "<tr><td class=rk>" + at + '</td><td class="sub">' + L("비공개", "Private") + '</td><td class="pt sub">-</td><td class="num hide-s sub">-</td>' + '<td class="num sub">-</td>' + (full ? '<td class="hide-s"></td>' : "") + "</tr>";
+}
+function winPct(p) {
+  var w = Number(p.w) || 0, n = w + (Number(p.l) || 0);
+  return n ? (w === n ? 100 : w === 0 ? 0 : Math.min(99, Math.max(1, Math.round(w * 100 / n)))) + "%" : "-";
 }
 function drawNow() {
   var s = (league && league.season) || { name: "시즌 1", start: "2026-11-27", end: "2026-12-27" };
@@ -202,7 +206,7 @@ function drawNow() {
     var c = club(p.c);
     var mo = motto(p.m);
     return "<tr><td class=rk>" + (i + 1) + "</td><td>" + crest(p.e) + "<b>" + esc(p.n) + "</b>" + (c ? ' <span class="sub">· ' + esc(c) + "</span>" : "") + (mo ? '<span class="motto">"' + esc(mo) + '"</span>' : "") + "</td><td class=pt>" + Number(p.p) +
-      '</td><td class="num hide-s">' + Number(p.w) + "-" + Number(p.l) + '</td><td class="hide-s">' + form(p.f) + "</td></tr>";
+      '</td><td class="num hide-s">' + Number(p.w) + "-" + Number(p.l) + '</td><td class="num">' + winPct(p) + '</td><td class="hide-s">' + form(p.f) + "</td></tr>";
   }).join("");
 }
 
@@ -213,21 +217,21 @@ function drawPast() {
   $("pastSel").innerHTML = pastList.map(function (p) { return '<option value="' + esc(p.id) + '"' + (p.id === pastId ? " selected" : "") + ">" + esc(seasonName(p.name)) + "</option>"; }).join("");
   var d = pastCache[pastId];
   if (!pastId) { $("pastInfo").textContent = L("지난 시즌 목록을 지금 못 읽었어요.", "The past seasons are unavailable right now."); return; }
-  if (!d) { $("pastRows").innerHTML = '<tr><td colspan="4" class="sub">' + L("불러오는 중…", "Loading…") + "</td></tr>"; return; }
+  if (!d) { $("pastRows").innerHTML = '<tr><td colspan="5" class="sub">' + L("불러오는 중…", "Loading…") + "</td></tr>"; return; }
   var s = d.season || {};
   $("pastInfo").textContent = (s.start || "").slice(0, 10) + " ~ " + (s.end || "").slice(0, 10) + " · " + (d.d1 ? L("1부 리그 최종 순위 · 클럽 매치 ", "first division, final table · club matches ") + Number(d.games || 0).toLocaleString() + L("경기", "") : L("랭크전 ", "ranked ") + Number(d.games || 0) + L("경기", " matches"));
   $("pastRows").innerHTML = (d.d1 ? withHidden(d) : d.players || []).map(function (p, i) {
     if (p.hid) return hidRow(i + 1, false);
     var c = d.d1 ? club(p.c) : "";
-    return "<tr><td class=rk>" + (i + 1) + "</td><td>" + (d.d1 ? crest(p.e) + "<b>" + esc(p.n) + "</b>" : esc(p.n)) + (c ? ' <span class="sub">· ' + esc(c) + "</span>" : "") + "</td><td class=pt>" + Number(p.p) + '</td><td class="num hide-s">' + Number(p.w) + "-" + Number(p.l) + "</td></tr>";
-  }).join("") || '<tr><td colspan="4" class="sub">' + L("기록이 없어요.", "No records.") + "</td></tr>";
+    return "<tr><td class=rk>" + (i + 1) + "</td><td>" + (d.d1 ? crest(p.e) + "<b>" + esc(p.n) + "</b>" : esc(p.n)) + (c ? ' <span class="sub">· ' + esc(c) + "</span>" : "") + "</td><td class=pt>" + Number(p.p) + '</td><td class="num hide-s">' + Number(p.w) + "-" + Number(p.l) + '</td><td class="num">' + winPct(p) + "</td></tr>";
+  }).join("") || '<tr><td colspan="5" class="sub">' + L("기록이 없어요.", "No records.") + "</td></tr>";
 }
 function showPast(id) {
   pastId = id; drawPast();
   if (pastCache[id]) return;
   var isLocal = LOCAL_PAST.some(function (p) { return p.id === id; });
   (isLocal ? fetch("ranking_" + id + ".json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }) : getJSON(id.indexOf("lg:") === 0 ? "league_" + encodeURIComponent(id.slice(3)) + ".json" : "ranking_" + encodeURIComponent(id) + ".json")).then(function (d) { pastCache[id] = d; if (pastId === id) drawPast(); })
-    .catch(function () { $("pastRows").innerHTML = '<tr><td colspan="4" class="sub">' + L("이 시즌 기록을 지금 못 읽었어요.", "This season is unavailable right now.") + "</td></tr>"; });
+    .catch(function () { $("pastRows").innerHTML = '<tr><td colspan="5" class="sub">' + L("이 시즌 기록을 지금 못 읽었어요.", "This season is unavailable right now.") + "</td></tr>"; });
 }
 $("pastSel").onchange = function () { showPast(this.value); };
 function pastReady() {

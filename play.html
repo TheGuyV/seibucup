@@ -363,6 +363,8 @@
   #chatPub .row.staff .bn { color: #ffab6e !important; font-weight: 700; }
   #chatPub .stag { display: inline-block; font-size: .78em; font-weight: 700; color: #1b1205; background: #ff8a3d; border-radius: 4px; padding: 0 5px; margin-right: 5px; }
   #chatPub .me .bb { background: #2f62b8; border-color: #2f62b8; color: #fff; }
+  #chatPub .row.qk .bb { background: transparent; border-color: #33373d; color: #8c929b; } #chatPub .row.qk .bn { opacity: .6; }
+  #chatPub .row.foe .bb { background: #4a3a0c; border-color: #ffc828; color: #ffe9a8; font-weight: 700; }
   #chatPub .bt { font-size: 10.5px; color: #8c929b; white-space: nowrap; font-variant-numeric: tabular-nums; }
   #chatPub .pill { width: fit-content; max-width: 92%; margin: 8px auto 0; font-size: 11.5px; color: #aab0b9; background: #2c2f34; border-radius: 10px; padding: 1px 11px; text-align: center; overflow-wrap: anywhere; white-space: normal; }
   #chatPub .pill.join { background: #1c3a26; color: #82d79b; }
@@ -1260,7 +1262,7 @@
   var pubLast = { n: null, when: null, tEl: null, day: undefined };
   var NAME_COL = ['#be96f0', '#eba95a', '#a59bf5', '#dcbe6e', '#96afe6', '#6ecdd2'];
   function nameCol(n) { var h = 0; for (var i = 0; i < n.length; i++) h = (h * 31 + n.charCodeAt(i)) >>> 0; return NAME_COL[h % NAME_COL.length]; }
-  function pubAdd(box, when, who, text, sys, mark, dev) {
+  function pubAdd(box, when, who, text, sys, mark, dev, qk) {
     var day = /^\d\d-\d\d /.test(when) ? when.slice(0, 5) : null, hm = when.replace(/^\d\d-\d\d /, '');
     function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
     if (day !== pubLast.day) {
@@ -1277,7 +1279,7 @@
     var me = who === net.nick, run = pubLast.n === who;
     if (run && pubLast.when === when && pubLast.tEl) pubLast.tEl.remove();
     var staff = !!(net.staff && net.staff[(who || '').toLowerCase()]);
-    var row = el('div', 'row' + (me ? ' me' : '') + (run ? '' : ' first') + (staff ? ' staff' : ''));
+    var row = el('div', 'row' + (me ? ' me' : '') + (run ? '' : ' first') + (staff ? ' staff' : '') + (qk ? ' ' + qk : ''));
     if (!me && !run) {
       var bn = el('div', 'bn'); bn.style.color = nameCol(who);
       if (mark && SKILL_SYM[mark] && mark !== '?') { var mk = el('span', 'chm sk-' + mark, SKILL_SYM[mark]); mk.title = skillWord(mark); bn.appendChild(mk); }
@@ -1289,10 +1291,10 @@
     bl.appendChild(el('div', 'bb', text)); bl.appendChild(tm); row.appendChild(bl); box.appendChild(row);
     pubLast.n = who; pubLast.when = when; pubLast.tEl = tm;
   }
-  function chat(tab, when, who, text, sys, slot, mark, dev) {
+  function chat(tab, when, who, text, sys, slot, mark, dev, qk) {
     var box = $(tab === 'room' ? 'chatRoom' : 'chatPub'), d = document.createElement('div');
     if (tab !== 'room') {
-      pubAdd(box, when, who, text, sys, mark, dev);
+      pubAdd(box, when, who, text, sys, mark, dev, qk);
       while (box.childNodes.length > 400) box.removeChild(box.firstChild);
       box.scrollTop = box.scrollHeight;
       if (tab !== net.tab) document.querySelector('.ctabs [data-tab="' + tab + '"]').classList.add('ping');
@@ -1606,14 +1608,14 @@
     else if (cmd === 'JOINED') { var a = arg.split(' '), jm = SKILL_SYM[a[3]] && a[3] !== '?' ? SKILL_SYM[a[3]] + ' ' : ''; net.online = +a[1] || net.online; drawStatus(); if (a[0] !== net.nick) sys('pub', T(jm + kindText(a[2]) + a[0] + ' 님이 들어왔습니다', jm + kindText(a[2]) + a[0] + ' joined'), 'join'); }
 
     else if (cmd === 'PARTED') { var q = arg.split(' '); net.online = +q[1] || net.online; drawStatus(); if (q[0] !== net.nick) sys('pub', T(kindText(q[2]) + q[0] + ' 님이 나갔습니다', kindText(q[2]) + q[0] + ' left')); }
-    else if (cmd === 'NOTE' || cmd === 'NOTEM' || cmd === 'NOTEV') {
+    else if (cmd === 'NOTE' || cmd === 'NOTEM' || cmd === 'NOTEV' || cmd === 'NOTEF') {
 
-      var nm = '', nd = '';
-      if (cmd === 'NOTEV') { nd = arg.charAt(0); arg = arg.slice(2); cmd = 'NOTEM'; }
+      var nm = '', nd = '', nq = cmd === 'NOTEF' ? 'foe' : ''; if (nq) cmd = 'NOTEV';
+      if (cmd === 'NOTEV') { nd = arg.charAt(0); if (!nq && (nd === 'P' || nd === 'W')) nq = 'qk'; nd = nd.toLowerCase(); arg = arg.slice(2); cmd = 'NOTEM'; }
       if (cmd === 'NOTEM') { nm = arg.charAt(0); if (nm === '-') nm = ''; arg = arg.slice(2); }
       var p = arg.split(' '), d = new Date(+p[0] || Date.now());
       var when = (d.toDateString() === new Date().toDateString()) ? hhmm(d) : ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2) + ' ' + hhmm(d);
-      chat('pub', when, p[1], p.slice(2).join(' '), false, undefined, nm, nd);
+      chat('pub', when, p[1], p.slice(2).join(' '), false, undefined, nm, nd, nq);
     }
     else if (cmd === 'NOTICE') { net.notice = arg.split('\t'); noticeIdx = 0; drawNotice(); }
     else if (cmd === 'ATTEND') {
@@ -2114,7 +2116,7 @@
     ws.binaryType = 'arraybuffer'; net.ws = ws; net.buf = ''; net.pingSent = false; netSay(T('접속 중…', 'Connecting…')); drawNet();
     var dec = new TextDecoder();
     ws.onopen = function () {
-      send('HELLO ' + nick); send('AGREE ' + (noticeOk() ? NOTICE_V : 0)); send('CAPS dv');
+      send('HELLO ' + nick); send('AGREE ' + (noticeOk() ? NOTICE_V : 0)); send('CAPS dv qk');
       net.timer = setInterval(function () { net.pingAt = performance.now(); send('PING ' + Math.max(0, net.rtt)); }, 15000);
       setTimeout(function () { net.pingAt = performance.now(); send('PING'); }, 300);
     };
