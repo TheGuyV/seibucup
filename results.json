@@ -1,4 +1,5 @@
 [
+{"when":"2027-01-02 15:50","room":25,"type":"1v1","time":150,"players":2,"score":[2,0],"teams":[9,10],"ft":2,"series":"25-270102155049-16","nicks":["치주물루UTD","seed","",""],"replay":"replays/20270102_155049_치주물루UTD_vs_seed_2-0_p1.seibu","edition":"cupsocs2"},
 {"when":"2027-01-02 15:47","room":24,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[9,10],"ft":2,"series":"24-270102154727-15","nicks":["치주물루UTD","드래곤타이거","",""],"replay":"replays/20270102_154727_치주물루UTD_vs_드래곤타이거_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2027-01-02 15:43","room":23,"type":"1v1","time":150,"players":2,"score":[0,1],"teams":[10,9],"ft":2,"series":"23-270102154346-14","nicks":["seed","치주물루UTD","",""],"replay":"replays/20270102_154346_seed_vs_치주물루UTD_0-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2027-01-02 15:40","room":22,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[5,10],"ft":2,"series":"17-270102153125-11","ranked":1,"tnames":{"surferKIM":["Like_a_jazz","KIM"],"드래곤타이거":["드래곤타이거","CYB"]},"nicks":["surferKIM","드래곤타이거","",""],"replay":"replays/20270102_154000_surferKIM_vs_드래곤타이거_2-1_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-31 16:05","room":149,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[10,10],"ft":2,"series":"149-261231160541-82","nicks":["연합함대","seed","",""],"replay":"replays/20261231_160541_연합함대_vs_seed_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-31 16:02","room":147,"type":"1v1","time":150,"players":2,"score":[4,3],"teams":[10,10],"ft":2,"series":"147-261231160220-81","nicks":["연합함대","seed","",""],"replay":"replays/20261231_160220_연합함대_vs_seed_4-3_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-31 16:01","room":146,"type":"1v1","time":150,"players":2,"score":[1,5],"teams":[6,9],"ft":2,"series":"146-261231160124-80","ranked":1,"tnames":{"로또영":["로또영 FC","LDY"],"hihello":["hihello","SFL"]},"nicks":["로또영","hihello","",""],"replay":"replays/20261231_160124_로또영_vs_hihello_1-5_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-31 15:58","room":145,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[10,10],"ft":2,"series":"145-261231155822-79","nicks":["연합함대","seed","",""],"replay":"replays/20261231_155822_연합함대_vs_seed_3-2_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-31 15:54","room":144,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[10,10],"ft":2,"series":"144-261231155450-78","nicks":["연합함대","seed","",""],"replay":"replays/20261231_155450_연합함대_vs_seed_3-2_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-31 15:58","room":145,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[10,10],"ft":2,"series":"145-261231155822-79","nicks":["연합함대","seed","",""],"replay":"replays/20261231_155822_연합함대_vs_seed_3-2_p1.seibu","edition":"cupsocs2"}
 ]
