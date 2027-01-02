@@ -1,4 +1,5 @@
 [
+{"when":"2027-01-02 15:29","room":16,"type":"1v1","time":150,"players":2,"score":[3,4],"teams":[10,9],"ft":2,"series":"16-270102152906-10","nicks":["seed","치주물루UTD","",""],"replay":"replays/20270102_152905_seed_vs_치주물루UTD_3-4_p1.seibu","edition":"cupsocs2"},
 {"when":"2027-01-02 15:23","room":15,"type":"1v1","time":150,"players":2,"score":[3,2],"teams":[4,9],"ft":2,"series":"15-270102152338-9","nicks":["기러기","치주물루UTD","",""],"replay":"replays/20270102_152338_기러기_vs_치주물루UTD_3-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2027-01-02 15:17","room":14,"type":"1v1","time":150,"players":2,"score":[3,4],"teams":[10,4],"ft":2,"series":"14-270102151719-8","nicks":["seed","기러기","",""],"replay":"replays/20270102_151719_seed_vs_기러기_3-4_p1.seibu","edition":"cupsocs2"},
 {"when":"2027-01-02 15:12","room":13,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[9,9],"ft":2,"series":"12-270102150825-7","ranked":1,"tnames":{"기러기":["기러기 FC","USA"],"치주물루UTD":["치주물루UTD","GAD"]},"nicks":["기러기","치주물루UTD","",""],"replay":"replays/20270102_151256_기러기_vs_치주물루UTD_2-3_p1.seibu","edition":"cupsocs2"},
@@ -297,6 +298,5 @@
 {"when":"2026-12-31 15:22","room":140,"type":"1v1","time":150,"players":2,"score":[1,2],"teams":[7,10],"ft":2,"series":"140-261231152205-74","nicks":["인형의기사","seed","",""],"replay":"replays/20261231_152205_인형의기사_vs_seed_1-2_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-31 15:18","room":139,"type":"1v1","time":150,"players":2,"score":[2,1],"teams":[10,10],"ft":2,"series":"139-261231151803-73","nicks":["seed","연합함대","",""],"replay":"replays/20261231_151802_seed_vs_연합함대_2-1_p1.seibu","edition":"cupsocs2"},
 {"when":"2026-12-31 15:17","room":138,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[4,7],"ft":2,"series":"138-261231151742-72","ranked":1,"tnames":{"기러기":["기러기 FC","USA"],"인형의기사":["인형의기사 FC","KOD"]},"nicks":["기러기","인형의기사","",""],"replay":"replays/20261231_151742_기러기_vs_인형의기사_2-3_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-31 15:13","room":137,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[7,10],"ft":2,"series":"137-261231151343-71","nicks":["인형의기사","seed","",""],"replay":"replays/20261231_151343_인형의기사_vs_seed_2-3_p1.seibu","edition":"cupsocs2"},
-{"when":"2026-12-31 14:51","room":132,"type":"1v1","time":150,"players":2,"score":[0,2],"teams":[5,10],"ft":2,"series":"132-261231145104-70","nicks":["sonkei","seed","",""],"replay":"replays/20261231_145104_sonkei_vs_seed_0-2_p1.seibu","edition":"cupsocs2"}
+{"when":"2026-12-31 15:13","room":137,"type":"1v1","time":150,"players":2,"score":[2,3],"teams":[7,10],"ft":2,"series":"137-261231151343-71","nicks":["인형의기사","seed","",""],"replay":"replays/20261231_151343_인형의기사_vs_seed_2-3_p1.seibu","edition":"cupsocs2"}
 ]
